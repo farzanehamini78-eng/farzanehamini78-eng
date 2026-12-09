@@ -16,13 +16,7 @@ I design modular analytics workflows and operational data models for **e-commerc
 - **Databases & Storage:** `DuckDB`, `PostgreSQL` (`pgAdmin 4`)
 - **BI & Decision Reporting:** `Power BI` (DAX, Star Schema modeling, Executive & Operational Dashboards)
 - **Version Control & Workflow:** `Git`, `GitHub`, `VS Code`
-
-### 📌 Featured Project
-
-- **[cosmetics-inventory-analytics](https://github.com/farzanehamini78-eng/cosmetics-inventory-analytics)** — End-to-end analytics engineering pipeline solving inventory replenishment, unit profitability (`CM1–CM3`), batch expiration risk, and repeat purchase modeling for cosmetics retail and D2C operations.
-
----
-
+  
 📫 **Open to remote, project-based collaborations across global time zones (async-friendly workflows).**
 
 - 🧱 **Data Modeling & Transformation:** `SQL`, `dbt` (staging → intermediate → marts, schema & data quality tests)
