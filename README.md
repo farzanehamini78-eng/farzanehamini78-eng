@@ -1,14 +1,29 @@
 ## 👋 Hi, I'm Farzaneh Amini — Analytics Engineer
 
-I design modular analytics workflows and operational data models for **e-commerce** and **supply chain** teams using **SQL**, **dbt**, **Python (Polars)**, **DuckDB**, and **Power BI**.
+I design modular analytics workflows and operational data models for **e-commerce**, **beauty/cosmetics brands**, and **retail supply chains** using **SQL**, **dbt**, **Python (Polars)**, **DuckDB**, **PostgreSQL**, and **Power BI**.
 
 ### 🎯 Core Operational Focus Areas
 
-- 📦 **Inventory & Demand Balance:** Isolating baseline demand from promotional spikes and calculating `ADS`, `Safety Stock`, `ROP`, `DIO`, and `ABC-XYZ` segmentation to prevent stockouts and overstock capital.
-- 💰 **True Unit Economics & Margin Leakage (`CM1–CM3`):** Allocating discounts, returns, shipping, payment gateway fees, and ad spend to expose true product-level profitability.
-- 🚚 **Supply & Multi-Warehouse Flow:** Evaluating supplier reliability (`OTIF`, `P90 Lead Time`) and detecting inventory imbalances across warehouses and branches.
+- 📦 **Inventory & Demand Balance:** Isolating baseline demand from promotional spikes and calculating `ADS`, `Safety Stock`, `ROP`, `DIO`, and `ABC-XYZ` segmentation to prevent stockouts and trapped working capital.
+- 💰 **True Unit Economics & Margin Leakage (`CM1–CM3`):** Allocating discounts, returns, shipping, payment gateway fees, and ad spend to uncover hidden losses and expose true product-level profitability.
+- ⏳ **Shelf-Life, Batch & Expiration Risk:** Prioritizing at-risk inventory (`FEFO`) and tracking expiring batches (`30/60/90-day` windows) to reduce spoilage and forced markdowns on time-sensitive products.
+- 🔁 **Customer Retention & Repeat Purchase Optimization:** Analyzing repeat order rates, replenishment cycles, `LTV`, and market basket affinity to build high-margin product bundles.
 
 ### 🛠️ Technical Stack
+
+- **Data Transformation & Modeling:** `SQL`, `dbt-core` (Dimensional Modeling, Incremental Models, Automated Data Quality Tests & Documentation)
+- **Data Ingestion & Profiling:** `Python`, `Polars` (Lazy evaluation, anomaly detection, schema validation)
+- **Databases & Storage:** `DuckDB`, `PostgreSQL` (`pgAdmin 4`)
+- **BI & Decision Reporting:** `Power BI` (DAX, Star Schema modeling, Executive & Operational Dashboards)
+- **Version Control & Workflow:** `Git`, `GitHub`, `VS Code`
+
+### 📌 Featured Project
+
+- **[cosmetics-inventory-analytics](https://github.com/farzanehamini78-eng/cosmetics-inventory-analytics)** — End-to-end analytics engineering pipeline solving inventory replenishment, unit profitability (`CM1–CM3`), batch expiration risk, and repeat purchase modeling for cosmetics retail and D2C operations.
+
+---
+
+📫 **Open to remote, project-based collaborations across global time zones (async-friendly workflows).**
 
 - 🧱 **Data Modeling & Transformation:** `SQL`, `dbt` (staging → intermediate → marts, schema & data quality tests)
 - ⚡ **Data Processing & Engines:** `Python`, `Polars`, `DuckDB`
